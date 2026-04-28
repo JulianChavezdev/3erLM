@@ -1,0 +1,84 @@
+{
+    "documentaries": [
+        {
+            "id": 1,
+            "img": "/images/coello.jpg",
+            "name": "Arturo Coello",
+            "ranking": 1,
+            "Fippoints": 13054,
+            "edad": 22
+        },
+        {
+            "id": 2,
+            "img": "/images/tapia.jpg",
+            "name": "Agustín Tapia",
+            "ranking": 2,
+            "Fippoints": 12500,
+            "edad": 24
+        },
+        {
+            "id": 3,
+            "img": "/images/galan.jpg",
+            "name": "Alejandro Galán",
+            "ranking": 3,
+            "Fippoints": 11000,
+            "edad": 27
+        },
+        {
+            "id": 4,
+            "img": "/images/lebron.jpg",
+            "name": "Juan Lebrón",
+            "ranking": 4,
+            "Fippoints": 10500,
+            "edad": 29
+        },
+        {
+            "id": 5,
+            "img": "/images/dinenno.jpg",
+            "name": "Martín Di Nenno",
+            "ranking": 5,
+            "Fippoints": 9500,
+            "edad": 27
+        },
+        {
+            "id": 6,
+            "img": "/images/stupaczuk.jpg",
+            "name": "Franco Stupaczuk",
+            "ranking": 6,
+            "Fippoints": 9200,
+            "edad": 28
+        },
+        {
+            "id": 7,
+            "img": "/images/chingotto.jpg",
+            "name": "Federico Chingotto",
+            "ranking": 7,
+            "Fippoints": 8800,
+            "edad": 26
+        },
+        {
+            "id": 8,
+            "img": "/images/navarro.jpg",
+            "name": "Paquito Navarro",
+            "ranking": 8,
+            "Fippoints": 8500,
+            "edad": 35
+        },
+        {
+            "id": 9,
+            "img": "/images/sanyo.jpg",
+            "name": "Sanyo Gutiérrez",
+            "ranking": 9,
+            "Fippoints": 7000,
+            "edad": 39
+        },
+        {
+            "id": 10,
+            "img": "/images/belasteguin.jpg",
+            "name": "Fernando Belasteguín",
+            "ranking": 10,
+            "Fippoints": 6500,
+            "edad": 44
+        }
+    ]
+}
